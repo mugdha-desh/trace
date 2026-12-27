@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated data and databases
+data/*
+!data/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Machine learning artifacts
+*.pkl
+*.joblib
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# macOS and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
